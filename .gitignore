@@ -1,0 +1,10 @@
+logs/
+data/chroma/
+data/uploads/
+runtime/Lib/
+runtime/Scripts/
+app/packages/
+__pycache__/
+*.pyc
+*.egg-info/
+.env

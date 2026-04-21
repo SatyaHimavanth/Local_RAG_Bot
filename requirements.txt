@@ -1,0 +1,10 @@
+chromadb
+docling
+gguf
+fastapi
+psutil
+pydantic
+python-dotenv
+python-multipart
+httpx
+uvicorn
